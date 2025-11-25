@@ -1,0 +1,18 @@
+# Archivos compilados
+*.o
+*.d
+main
+main-debug
+
+# Archivos de depuración
+*.dSYM/
+*.su
+*.idb
+*.pdb
+
+# Archivos temporales
+*~
+.DS_Store
+
+# Cache
+.ccls-cache/
